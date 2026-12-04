@@ -845,3 +845,13 @@ Senior Full-Stack & AI Engineer
 
 - Website: [adamblansett.com](https://adamblansett.com)
 - GitHub: [@adamblansett](https://github.com/adamblansett)
+
+---
+
+## Production Deployment & Custom Engineering
+
+Need help setting up automated LLM evaluation pipelines, private open-weight inference, or production guardrails?
+
+- **Architecture Case Study:** [https://adamblansett.com/portfolio/llm-eval-toolkit/](https://adamblansett.com/portfolio/llm-eval-toolkit/)
+- **Related Solution / Calculators:** [AI & LLM Engineering](https://adamblansett.com/services/ai-engineering/) · [LLM GPU & VRAM Sizer](https://adamblansett.com/tools/llm-gpu-calculator/) · [AI API vs. Self-Hosted Cost Calculator](https://adamblansett.com/tools/ai-cost-calculator/)
+- **Next Steps:** [Book a free 30-minute call](https://adamblansett.com/book/) or start with a fixed-scope [48-Hour Codebase Audit ($2,500)](https://adamblansett.com/audit/).
