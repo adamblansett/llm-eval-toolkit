@@ -1,6 +1,10 @@
 {
-  "name": "llm-eval-toolkit",
+  "name": "@adamblansett/llm-eval-toolkit",
   "version": "0.2.0",
+  "mcpName": "io.github.adamblansett/llm-eval-toolkit",
+  "publishConfig": {
+    "access": "public"
+  },
   "description": "Developer-focused, contract-based evaluation framework and regression detection for AI application outputs",
   "type": "module",
   "main": "./dist/index.js",
@@ -16,6 +20,8 @@
   },
   "files": [
     "dist",
+    "smithery.yaml",
+    "server.json",
     "README.md",
     "LICENSE"
   ],
