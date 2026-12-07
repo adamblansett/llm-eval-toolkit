@@ -12,12 +12,13 @@ import { IncompatibleBaselineError } from '../regression/comparator.js';
 import { FileReadError } from '../utils/fs.js';
 import { PathSecurityError } from '../utils/path.js';
 import { ExitCode } from '../config/exit-codes.js';
+import { createMcpCommand, startMcpServer } from '../mcp.js';
 
 export function createProgram(): Command {
   const program = new Command('llm-eval');
 
   program
-    .version('0.1.0')
+    .version('0.2.0')
     .description(
       'Developer-focused, contract-based evaluation framework and regression detection for AI application outputs',
     );
@@ -25,11 +26,16 @@ export function createProgram(): Command {
   program.addCommand(createRunCommand());
   program.addCommand(createBaselineCommand());
   program.addCommand(createDatasetCommand());
+  program.addCommand(createMcpCommand());
 
   return program;
 }
 
 export async function main(args: string[] = process.argv): Promise<void> {
+  if (args.includes('--mcp')) {
+    startMcpServer();
+    return;
+  }
   const program = createProgram();
   program.exitOverride();
 

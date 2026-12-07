@@ -77,7 +77,8 @@ Traditional unit tests expect predictable, deterministic behavior. When applicat
 - **Developer Experience**: Interactive `--watch` mode, case tagging (`--tag`) and regex filtering (`--grep`), standalone `dataset validate` subcommand, and type-safe configuration files (`defineConfig`).
 - **Stable Exit Codes**: Explicit process exit codes (0–4) designed for CI automation.
 - **Custom Evaluator Extensibility**: Strongly typed API for registering and dynamically loading custom evaluators (`-e <paths...>`).
-- **Security-First Architecture**: Path traversal prevention, safe atomic file writes, payload sanitization to protect sensitive data, and input size boundaries.
+- **Exit Codes & Safety:** Deterministic CI exit codes (0–4), path traversal protection, atomic writes, and secret sanitization.
+- **Model Context Protocol (MCP) Stdio Server (`--mcp`):** Run offline via `npx -y github:adamblansett/llm-eval-toolkit#v0.2.0 --mcp` exposing `validate_eval_dataset`, `run_eval_contract`, and `compare_eval_baseline`.
 
 ---
 

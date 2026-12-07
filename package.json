@@ -1,6 +1,6 @@
 {
   "name": "llm-eval-toolkit",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Developer-focused, contract-based evaluation framework and regression detection for AI application outputs",
   "type": "module",
   "main": "./dist/index.js",
