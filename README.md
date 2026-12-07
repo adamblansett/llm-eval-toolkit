@@ -1,6 +1,8 @@
 # LLM Eval Toolkit
 
 [![CI](https://github.com/adamblansett/llm-eval-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/adamblansett/llm-eval-toolkit/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/@adamblansett/llm-eval-toolkit.svg)](https://www.npmjs.com/package/@adamblansett/llm-eval-toolkit)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-active-brightgreen)](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.adamblansett/llm-eval-toolkit)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18.0.0-green.svg)](package.json)
 
