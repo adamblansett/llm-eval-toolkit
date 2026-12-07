@@ -30,7 +30,7 @@ describe('CLI Integration Tests', () => {
 
   it('prints version and exits with 0', async () => {
     const { stdout } = await execFileAsync('node', [cliEntry, '--version']);
-    expect(stdout.trim()).toBe('0.1.0');
+    expect(stdout.trim()).toBe('0.2.0');
   });
 
   it('runs a completely passing evaluation and exits with 0', async () => {
