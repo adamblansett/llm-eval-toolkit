@@ -10,6 +10,9 @@
 
 LLM Eval Toolkit validates AI outputs against explicit contracts, detects regressions between evaluation runs, and integrates directly with CI/CD workflows. The core engine runs **100% locally and deterministically**—no API keys, no network access, no paid model subscriptions, and no external dependencies required.
 
+> **Important Evaluation Toolkit Disclaimer (No Model Safety Guarantee):**
+> `llm-eval-toolkit` is an automated LLM output testing utility provided **"as is"**, without warranty of any kind, under the MIT License. Evaluation scores do not guarantee factual accuracy, safety, regulatory compliance, or production readiness; validate models and prompts thoroughly in staging before production use.
+
 ---
 
 ## Table of Contents
