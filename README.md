@@ -12,6 +12,8 @@ LLM Eval Toolkit validates AI outputs against explicit contracts, detects regres
 
 > **Important Evaluation Toolkit Disclaimer (No Model Safety Guarantee):**
 > `llm-eval-toolkit` is an automated LLM output testing utility provided **"as is"**, without warranty of any kind, under the MIT License. Evaluation scores do not guarantee factual accuracy, safety, regulatory compliance, or production readiness; validate models and prompts thoroughly in staging before production use.
+> **AI & Automated Output Notice:** AI models and automated tools can make mistakes—outputs may be inaccurate, incomplete, outdated, or hallucinated and do not constitute financial, investment, accounting, tax, legal, or other professional advice. Always verify results independently with a qualified professional before acting or relying on them.
+> **No Liability (Use at Your Own Risk):** Neither the author nor any contributors shall be held liable for any direct, indirect, incidental, consequential, financial, or other damages, losses, penalties, or decisions arising from the use of or reliance on this software or its outputs.
 
 ---
 
